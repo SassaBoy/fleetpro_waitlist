@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FleetPro: run your taxis and vehicles from your phone</title>
+<meta name="description" content="FleetPro helps taxi, e-hailing, car hire and transport owners in Namibia track driver payments, vehicles, expenses and documents. Join the early access list.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1220;--card:#121C30;--line:#22304D;--tx:#E8EEF8;--mu:#93A3BF;--ac:#19B6C8;--ok:#2DD4A0;--warn:#F5B84B}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 'Instrument Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.08;margin:0}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}.logo{font:800 22px 'Bricolage Grotesque';letter-spacing:-.5px}.logo i{color:var(--ac);font-style:normal}
+.btn{display:inline-block;background:var(--ac);color:#04121A;font-weight:600;border:0;border-radius:12px;padding:13px 22px;font-size:16px;cursor:pointer;text-decoration:none}.btn.g{background:transparent;color:var(--tx);border:1px solid var(--line)}.btn:disabled{opacity:.6}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:36px 0 56px}
+h1{font-size:clamp(38px,6vw,64px);font-weight:800;letter-spacing:-1.5px}.lead{color:var(--mu);font-size:19px;max-width:520px;margin:18px 0 26px}
+.count{display:flex;gap:10px;align-items:center;margin-top:18px;color:var(--mu);font-size:15px}.dot{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #2dd4a033}
+.phone{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:18px;max-width:330px;margin:auto;box-shadow:0 30px 60px #0008}
+.row{display:flex;justify-content:space-between;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);font-size:14px}.row:last-child{border:0}.row b{display:block;font-size:15px}.row span{color:var(--mu);font-size:12px}
+.tag{font-size:12px;border-radius:99px;padding:4px 10px;font-weight:600}.t1{background:#2dd4a022;color:var(--ok)}.t2{background:#f5b84b22;color:var(--warn)}.big{font:800 30px 'Bricolage Grotesque';margin:4px 0 12px}
+section{padding:44px 0}h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1px;margin-bottom:10px}.sub{color:var(--mu);max-width:620px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.f{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.f h3{font-size:19px;margin-bottom:6px}.f p{margin:0;color:var(--mu);font-size:15px}
+.who{display:flex;flex-wrap:wrap;gap:10px}.who span{border:1px solid var(--line);border-radius:99px;padding:8px 16px;color:var(--mu)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;max-width:720px;margin:auto}
+.bar{height:5px;background:var(--line);border-radius:9px;margin:6px 0 22px;overflow:hidden}.bar i{display:block;height:100%;width:33%;background:var(--ac);transition:.3s}
+label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}label small{color:var(--mu);font-weight:400}
+input,select,textarea{width:100%;background:#0D1627;color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit}input:focus,select:focus,textarea:focus,.chip:focus-within,.btn:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{position:relative}.chip input{position:absolute;opacity:0}.chip span{display:block;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--mu);background:#0D1627}.chip input:checked+span{background:#19b6c826;border-color:var(--ac);color:var(--tx)}
+.nav2{display:flex;gap:10px;justify-content:space-between;margin-top:26px}.hide{display:none}.err{color:#FF8A8A;margin-top:14px;min-height:20px;font-size:14px}.hp{position:absolute;left:-9999px}
+.ok{text-align:center}.ok .n{font:800 56px 'Bricolage Grotesque';color:var(--ac)}.share{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+footer{padding:36px 0 50px;color:var(--mu);font-size:14px;text-align:center;border-top:1px solid var(--line)}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="w"><nav><div class="logo">Fleet<i>Pro</i></div><a class="btn g" href="#join">Join early access</a></nav>
+<div class="hero"><div><h1>Stop chasing drivers for money. See every payment in one place.</h1>
+<p class="lead">FleetPro is a phone app for taxi, e-hailing, car hire and transport owners. Drivers submit payments with proof, you approve them, and your vehicles, expenses and documents stay in order. Built for Namibia.</p>
+<a class="btn" href="#join">Get early access, free</a><div class="count"><span class="dot"></span><span id="cnt">Owners are joining now</span></div></div>
+<div class="phone"><span style="color:var(--mu);font-size:13px">Collected this week</span><div class="big">N$ 18,450</div>
+<div class="row"><div><b>Johannes, Toyota Quest</b><span>Proof attached, 08:12</span></div><span class="tag t1">Approved</span></div>
+<div class="row"><div><b>Maria, Corolla</b><span>Waiting for your review</span></div><span class="tag t2">Pending</span></div>
+<div class="row"><div><b>Service due: Hilux NA 221</b><span>In 6 days</span></div><span class="tag t2">Alert</span></div>
+<div class="row"><div><b>Licence disc, Polo</b><span>Expires 14 Jan</span></div><span class="tag t2">Reminder</span></div></div></div></div>
+<div class="w"><section><h2>Everything an owner chases by WhatsApp today</h2><p class="sub">Replace notebooks, screenshots and spreadsheets with one record that your whole team can trust.</p>
+<div class="grid"><div class="f"><h3>Driver payments with proof</h3><p>Drivers upload the screenshot. You approve or reject. Only approved money counts as paid.</p></div><div class="f"><h3>Vehicles, service and licences</h3><p>Reminders before disc, insurance and service dates run out, sent by WhatsApp and email.</p></div><div class="f"><h3>Expenses and profit</h3><p>Fuel, repairs and parts per vehicle, so you know which car actually earns.</p></div><div class="f"><h3>Driver profiles and documents</h3><p>ID, licence, PrDP and clearance on file, with expiry alerts.</p></div><div class="f"><h3>Payslips and reports</h3><p>PDF payslips and weekly reports you can share or open in Excel.</p></div><div class="f"><h3>Works on any phone</h3><p>Android and iPhone, for owners, managers and drivers.</p></div></div></section>
+<section><h2>Made for</h2><div class="who"><span>Taxi owners</span><span>Uber and Yango fleets</span><span>Car hire</span><span>Shuttles and buses</span><span>Delivery and logistics</span><span>Truck operators</span></div></section>
+<section id="join"><div class="box"><h2>Join the early access list</h2><p class="sub" style="margin-bottom:6px">Takes about two minutes. Early members get free access during launch and a say in what we build first.</p><div class="bar"><i id="pg"></i></div>
+<form id="f" novalidate><input class="hp" name="website" tabindex="-1" autocomplete="off">
+<div class="st" data-s="1"><div class="two"><div><label>Full name</label><input name="name" autocomplete="name"></div><div><label>WhatsApp number <small>with country code</small></label><input name="whatsapp" inputmode="tel" placeholder="+264 81 000 0000" autocomplete="tel"></div></div>
+<label>Email</label><input name="email" type="email" autocomplete="email"><div class="two"><div><label>Country</label><input name="country" value="Namibia"></div><div><label>Town or city</label><input name="town" placeholder="Windhoek"></div></div>
+<label>Your role</label><select name="role"><option value="">Choose one</option><option>Fleet owner</option><option>Fleet manager</option><option>Operations or admin</option><option>Accountant or bookkeeper</option><option>Driver</option><option>Investor or partner</option><option>Other</option></select><label>Company or business name <small>optional</small></label><input name="company"></div>
+<div class="st hide" data-s="2"><label>What kind of business? <small>pick all that apply</small></label><div class="chips" data-n="businessTypes" data-o="Taxi|E-hailing (Uber, Yango, inDrive)|Car hire|Shuttle or bus|Delivery or courier|Trucks and haulage|Private or company cars|Other"></div>
+<div class="two"><div><label>How many vehicles?</label><select name="vehicles"><option value="">Choose one</option><option>1</option><option>2 to 5</option><option>6 to 10</option><option>11 to 25</option><option>26 to 50</option><option>50+</option></select></div><div><label>How many drivers?</label><select name="drivers"><option value="">Choose one</option><option>0 (I drive myself)</option><option>1 to 3</option><option>4 to 10</option><option>11 to 25</option><option>25+</option></select></div></div>
+<label>How do you manage things today?</label><select name="currentTool"><option value="">Choose one</option><option>Paper or notebook</option><option>WhatsApp only</option><option>Excel or Google Sheets</option><option>Another app or software</option><option>Nothing, no system</option></select>
+<label>Biggest problems today <small>pick up to 4</small></label><div class="chips" data-n="pains" data-max="4" data-o="Drivers pay late or short|No proof of payments|Tracking expenses and repairs|Missed licence or service dates|Knowing profit per vehicle|Driver documents and compliance|Accidents and incident records|Payslips and driver wages|Trusting drivers|Reports for tax or bank"></div></div>
+<div class="st hide" data-s="3"><label>Which features matter most? <small>pick all that apply</small></label><div class="chips" data-n="features" data-o="Payment approval|WhatsApp reminders|Expense tracking|Driver documents|Payslips|Live GPS tracking|Accounting reports|Fuel tracking|Booking and dispatch|Customer invoices"></div>
+<div class="two"><div><label>Fair monthly price for your fleet</label><select name="pricing"><option value="">Choose one</option><option>Under N$100</option><option>N$100 to N$200</option><option>N$200 to N$400</option><option>N$400 to N$800</option><option>More than N$800</option><option>Not sure yet</option></select></div><div><label>Your phone</label><select name="device"><option value="">Choose one</option><option>Android</option><option>iPhone</option><option>Both</option></select></div></div>
+<label>How would you pay? <small>pick all that apply</small></label><div class="chips" data-n="payMethods" data-o="Bank EFT|FNB eWallet|Standard Bank Blue Wallet|Bank Windhoek Easy Wallet|MTC Maris|Card|Cash deposit"></div>
+<label>How did you hear about us?</label><select name="source"><option value="">Choose one</option><option>WhatsApp</option><option>Facebook</option><option>Friend or colleague</option><option>Taxi association</option><option>Google</option><option>Event or flyer</option><option>Other</option></select>
+<label>Anything we should know? <small>optional</small></label><textarea name="notes" rows="3" maxlength="500"></textarea>
+<label class="chip" style="margin-top:16px"><input type="checkbox" name="beta"><span>I want to test the app early and give feedback</span></label>
+<label style="display:flex;gap:10px;font-weight:400;color:var(--mu)"><input type="checkbox" name="consent" style="width:auto;margin-top:4px"><span>I agree that FleetPro may contact me by WhatsApp and email about launch and early access, and store the details above for that purpose. I can ask to be removed at any time.</span></label></div>
+<div class="err" id="er" role="alert"></div><div class="nav2"><button type="button" class="btn g hide" id="bk">Back</button><button type="button" class="btn" id="nx">Continue</button></div></form>
+<div class="ok hide" id="done"><div class="n" id="pos">#</div><h2>You are on the list</h2><p class="sub" style="margin:8px auto">You are number <b id="pos2"></b>. Move up the list: every owner who joins with your link pushes your priority.</p><input id="lnk" readonly><div class="share"><a class="btn" id="wa" target="_blank" rel="noopener">Share on WhatsApp</a><button class="btn g" id="cp" type="button">Copy link</button></div><p class="sub" style="margin:16px auto 0" id="rf"></p></div></div></section></div>
+<footer>FleetPro, made in Namibia. Questions? Reply to the message we send you.</footer>
+<script>
+const $=s=>document.querySelector(s),F=$('#f'),ST=[...document.querySelectorAll('.st')];let cur=0;const ref=new URLSearchParams(location.search).get('ref')||'';
+document.querySelectorAll('.chips').forEach(c=>c.dataset.o.split('|').forEach(o=>{const l=document.createElement('label');l.className='chip';l.innerHTML='<input type="checkbox"><span></span>';l.querySelector('span').textContent=o;l.querySelector('input').value=o;c.append(l)}));
+document.querySelectorAll('.chips[data-max]').forEach(c=>c.addEventListener('change',e=>{if(c.querySelectorAll('input:checked').length>+c.dataset.max){e.target.checked=false;$('#er').textContent='You can pick up to '+c.dataset.max+'.'}}));
+fetch('/api/count').then(r=>r.json()).then(d=>{if(d.total>=5)$('#cnt').textContent=d.total+' owners and drivers have joined'}).catch(()=>{});
+const show=i=>{cur=i;ST.forEach((s,j)=>s.classList.toggle('hide',j!==i));$('#pg').style.width=(i+1)*33.3+'%';$('#bk').classList.toggle('hide',!i);$('#nx').textContent=i==2?'Join the list':'Continue';$('#er').textContent=''};
+const v=()=>{const g=n=>F.elements[n].value.trim();if(!cur){if(g('name').length<2)return'Please enter your name.';if(g('whatsapp').replace(/\D/g,'').length<7)return'Please enter your WhatsApp number with country code.';if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(g('email')))return'Please enter a valid email address.';if(!g('role'))return'Please choose your role.'}
+ if(cur==2&&!F.elements.consent.checked)return'Please tick the consent box to join.';return''};
+$('#bk').onclick=()=>show(cur-1);
+$('#nx').onclick=async()=>{const m=v();if(m){$('#er').textContent=m;return}if(cur<2)return show(cur+1);
+ const b={ref};new FormData(F).forEach((x,k)=>{if(!['beta','consent'].includes(k)&&!(k in b))b[k]=x});
+ document.querySelectorAll('.chips').forEach(c=>b[c.dataset.n]=[...c.querySelectorAll('input:checked')].map(i=>i.value));b.beta=F.elements.beta.checked;b.consent=true;
+ const btn=$('#nx');btn.disabled=true;btn.textContent='Joining...';
+ try{const r=await fetch('/api/join',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),d=await r.json();if(!r.ok)throw Error(d.error);
+  const u=location.origin+'/?ref='+d.refCode;F.classList.add('hide');$('#done').classList.remove('hide');$('#pos').textContent='#'+d.position;$('#pos2').textContent='#'+d.position;$('#lnk').value=u;
+  $('#wa').href='https://wa.me/?text='+encodeURIComponent('I just joined the early access list for FleetPro, an app to manage taxis and fleet vehicles. Join here: '+u);
+  $('#rf').textContent=d.referrals?d.referrals+' people joined with your link.':'';$('#cp').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(u);$('#cp').textContent='Copied'};scrollTo({top:$('#join').offsetTop-20,behavior:'smooth'})}
+ catch(e){$('#er').textContent=e.message||'Could not connect. Check your internet and try again.';btn.disabled=false;btn.textContent='Join the list'}};
+</script></body></html>
